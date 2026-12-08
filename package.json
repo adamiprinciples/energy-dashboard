@@ -1,0 +1,10 @@
+{
+  "name": "energy-dashboard",
+  "private": true,
+  "workspaces": [
+    "apps/*"
+  ],
+  "scripts": {
+    "dev": "bun run --parallel --filter './apps/*' dev"
+  }
+}
